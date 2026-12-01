@@ -187,37 +187,45 @@
   font-weight: 600;
 }
 
-/* 教材矢量插图与图谱展示框 */
+/* 教材文献原图、维基结构图与分子机制插图展示框 */
 .md-typeset img {
   max-width: 100%;
   height: auto;
   border-radius: 6px;
 }
 
-.md-typeset img[src$=".svg"] {
+.md-typeset img.paper-figure,
+.md-typeset img.commons-figure,
+.md-typeset img.textbook-figure {
   display: block;
-  margin: 1.2rem auto 0.5rem;
-  padding: 0.75rem;
-  background: #ffffff;
-  border: 1px solid var(--book-border);
-  border-radius: 8px;
-}
-
-[data-md-color-scheme="slate"] .md-typeset img[src$=".svg"] {
-  background: #f7fafb;
-  border-color: #364954;
+  margin: 0 auto;
+  max-height: 640px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
 }
 
 .md-typeset .paper-figure-open {
   display: block;
   width: 100%;
-  margin: 1.1rem 0 0.5rem;
-  padding: 0.6rem;
+  margin: 1.15rem 0 0.5rem;
+  padding: 0.65rem;
   border: 1px solid var(--book-border);
   border-radius: 8px;
   background: #ffffff;
   cursor: zoom-in;
   text-align: center;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.md-typeset .paper-figure-open:hover {
+  border-color: var(--book-accent);
+  box-shadow: 0 2px 10px rgba(22, 58, 74, 0.09);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .paper-figure-open {
+  background: #f8f9fa;
+  border-color: #364954;
 }
 
 .md-typeset .paper-figure-open:focus-visible {

@@ -121,8 +121,8 @@ def main() -> int:
             q_count = len(re.findall(r"^\?\?\?\s+question\s+", raw, flags=re.MULTILINE))
             if q_count < 5:
                 errors.append(f"[Insufficient Self-Test Questions ({q_count} < 5)] {rel_source}")
-            if not re.search(r"!\[[^\]]*\]\([^)]+\.svg\)", raw):
-                errors.append(f"[Missing SVG Figure] {rel_source}")
+            if not re.search(r"!\[[^\]]*\]\([^)]+\.(?:png|jpg|jpeg|webp)\)", raw, flags=re.IGNORECASE):
+                errors.append(f"[Missing Figure] {rel_source}")
             if "|" not in cleaned:
                 errors.append(f"[Missing Markdown Table] {rel_source}")
             if not re.search(r"^##\s+.*参考文献", raw, flags=re.MULTILINE):

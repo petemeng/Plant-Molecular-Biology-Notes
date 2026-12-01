@@ -38,6 +38,7 @@ jobs:
 
       - name: Validate and build site
         run: |
+          python scripts/check_figure_provenance.py
           python scripts/check_book_integrity.py
           mkdocs build --strict
 

@@ -49,6 +49,10 @@ mRNA 三联体密码子与氨基酸侧链之间无直接立体化学亲和力，
 
 ---
 
+![图 11.1 核糖体大小亚基界面 A/P/E 三位点 tRNA 递送、肽键转肽催化与延伸因子移位的分子插图](../assets/images/commons/ch11-goodsell-ribosome-elongation.png){: .commons-figure }
+
+*图 11.1 核糖体翻译延伸循环中氨酰-tRNA 校对进位、核酶转肽与移位因子驱动步进的结构插图（David S. Goodsell 绘制，RCSB PDB Molecule of the Month，Wikimedia Commons，CC BY 4.0）。**读图要点**：左起展示延伸因子携带氨酰-tRNA 进入解码中心 A 位完成双筛几何校对、大亚基 rRNA 肽酰转移酶中心（PTC 核酶）催化 P 位多肽链转移至 A 位氨基酸，以及 GTP 水解驱动核糖体沿 mRNA 精确向 `3'` 端步进一个三联体密码子（`3 nt`）。*
+
 ## 11.2 帽依赖型线性扫描起始与植物双帽结合复合物（`eIF4F` vs `eIFiso4F`）
 
 与细菌依靠 `16S rRNA` 反 Shine–Dalgarno 序列直接空降结合多顺反子 mRNA 内部核糖体结合位点不同，植物细胞质中逾 95% 的核编码 mRNA 遵循经典的**真核 5' 帽依赖型线性扫描模型（Cap-dependent linear scanning model）**，由十余种真核翻译起始因子（`eIFs`）按严格时序接力引导。
@@ -73,6 +77,10 @@ mRNA 三联体密码子与氨基酸侧链之间无直接立体化学亲和力，
 
 ---
 
+![图 11.2 真核生物 5' m7G 帽依赖型翻译起始复合物（eIF4F–43S PIC）闭环组装与线性扫描识别起始密码子流程](../assets/images/commons/ch11-eukaryotic-translation-initiation.png){: .commons-figure }
+
+*图 11.2 真核细胞帽依赖型翻译起始复合物组装与 5' UTR 扫描机制示意图（Wikimedia Commons，CC BY-SA 4.0）。**读图要点**：帽结合复合物 eIF4F（含帽结合蛋白 eIF4E、支架蛋白 eIF4G 与 DEAD-box 解旋酶 eIF4A）同时连接 `5' m7G` 帽与 `3'` 端多聚腺苷酸结合蛋白（PABP）形成闭环核糖核蛋白，招募携有 `eIF2·GTP·Met-tRNAi` 三元复合物的 40S 小亚基沿 `5' → 3'` 线性扫描直至遇到处于 Kozak 上下文的首个 `AUG` 连接 60S 大亚基。*
+
 ## 11.3 上游开放阅读框（`uORF`）动力学法则与 *TBF1* 免疫翻译门控工程
 
 正是由于真核 `43S` 复合体必须自 5' 帽起沿前导序列单向线性扫描才能触及下游编码蛋白质的**主开放阅读框（Main Open Reading Frame, `mORF`）**，任何出现在 `5'` 前导区（`5' leader`）内部的起始与终止密码子组合——即**上游开放阅读框（Upstream Open Reading Frame, `uORF`）**，都会天然截流扫描核糖体。全基因组 `Ribo-seq` 证实，拟南芥、水稻与玉米中高达 **30%–45%** 的核编码转录本（显著富集于转录因子、蛋白激酶、NLR 受体与激素信号组分）在 `5'` 前导区携带有功能活性的 `uORF`，将其作为低本底、快响应的翻译减速器或分子离合器。
@@ -87,11 +95,7 @@ mRNA 三联体密码子与氨基酸侧链之间无直接立体化学亲和力，
 
 ### 11.3.2 植物免疫翻译门控标杆拆解：*TBF1* 双芳香族 `uORF + R-motif` 机制与稳产抗病水稻工程
 
-董欣年团队对拟南芥免疫主控转录因子 **`TBF1`**（调控上百个内质网分泌伴侣基因护航抗菌蛋白外排，组成型过表达具强烈生长毒性）的研究，将 `uORF` 动力学转化为作物稳产抗病合成生物学元件（Pajerowska-Mukhtar et al., 2012; Xu et al., 2017a, 2017b；图 11.1）。
-
-![图 11.1 真核 43S 核糖体线性扫描模型与植物免疫 TBF1 uORF 盒的翻译门控工程](../assets/images/textbook/ch11-ribosome-scanning-and-uorf-gating.svg)
-
-*图 11.1 真核 43S 核糖体线性扫描模型与植物免疫 *TBF1* uORF 盒的翻译门控工程。**读图要点**：① 上方面板 **`A. 健康稳态叶片：上游开放阅读框（uORF1/uORF2）劫持扫描核糖体，主编码框（mORF）严密静默`**：嵌合转录本自左向右依次包含 5' `m7G` 帽、富嘌呤 **`R-motif`**、串联 **`uORF1` 与富含苯丙氨酸/色氨酸的 `uORF2`**、下游 **`mORF`（如 `TBF1` 或 `NPR1`）**及 `AAAA(n)` 尾。健康稳态下芳香族氨酰-tRNA 与三元复合体充裕，`43S` 核糖体在 `uORF2` 高效起始并在其终止处解离脱落（红色虚线箭头），零泄漏抑制抗病耗能蛋白合成。② 下方面板 **`B. 病原侵染分钟级响应：eIF2α 磷酸化 + R-motif 招募 PABP 触发泄露扫描直通 mORF`**：病原侵染引发苯丙氨酸瞬时耗竭与 `eIF2α` 磷酸化延迟三元复合体重装，叠加免疫磷酸化 **`PABP` 结合前端 `R-motif`** 提供内部招募推力（绿色跨越弧线），引导核糖体跨越 `uORF1/uORF2` 精准点燃 `mORF` 爆发翻译；底部概括 Xu et al. (2017b) 将『`35S` 启动子 + `TBF1` uORF 盒』置于 *AtNPR1* 前端导入水稻兼得广谱抗病与正常千粒重稳产的工程设计。*
+董欣年团队对拟南芥免疫主控转录因子 **`TBF1`**（调控上百个内质网分泌伴侣基因护航抗菌蛋白外排，组成型过表达具强烈生长毒性）的研究，将 `uORF` 动力学转化为作物稳产抗病合成生物学元件（Pajerowska-Mukhtar et al., 2012; Xu et al., 2017a, 2017b；图 11.3）。
 
 剖析 *TBF1* 约 500 nt 的 `5'` 前导序列，揭示了两套协同门控元件：
 
@@ -104,6 +108,10 @@ mRNA 三联体密码子与氨基酸侧链之间无直接立体化学亲和力，
     **合成生物学重编程与排他性对照**：① **嵌合载体与顺式失活对照**：在 *35S* 启动子与 *AtNPR1* 之间插入 *TBF1* 前导门控盒构建 **`35S:uORFs`~TBF1~`:AtNPR1`**，并同步构建点突变失活双 `uORF` 起始密码子的 **`35S:uorfs`~TBF1~`:AtNPR1`** 排他性对照；② **多维验证**：大田健康生长期内，`35S:uORFs`~TBF1~`:AtNPR1` 水稻虽高水平预存 *AtNPR1* mRNA 却检测不到基础蛋白（而 `uorfs` 突变对照大量堆积蛋白并重现矮化枯斑）；一旦接种水稻白叶枯病菌、细菌性条斑病菌或稻瘟菌，预存 mRNA 迅速转入重多聚核糖体组分原位合成 AtNPR1 蛋白限制病菌扩展，且多年田间小区实测其株高、分蘖数、结实率与千粒重与野生型完全一致，确立了“组成型预存 mRNA + 翻译门控按需释放”的无代价抗病育种范式。
 
 ---
+
+![图 11.3 植物免疫 TBF1 上游开放阅读框（uORF）翻译门控开关：静息态拦截与病原触发跨跃重起始机制](../assets/images/textbook/ch11-ribosome-uorf-translational-gate.jpg){: .textbook-figure }
+
+*图 11.3 植物 *TBF1* 前导 `uORF` 盒调控下游抗病基因（如 *NPR1*）按需翻译的分子门控逻辑（分子机制示意图）。**读图要点**：上排正常生长静息态下，扫描核糖体优先在富含苯丙氨酸密码子的上游开放阅读框（`uORF1/uORF2`）起始翻译并解离，强力压制下游主开放阅读框（mORF）翻译从而消除自身免疫产量代价；下排病原侵袭触发苯丙氨酸耗竭与起始因子磷酸化重编程后，40S 核糖体绕过抑制性 `uORF` 直抵下游抗病主编码框，在十余分钟内迅速爆发抗病蛋白合成。*
 
 ## 11.4 植物正链 RNA 病毒的非经典翻译劫持与作物隐性抗病毒基因本质
 
@@ -184,7 +192,7 @@ mRNA 三联体密码子与氨基酸侧链之间无直接立体化学亲和力，
 6. Robaglia C, Caranta C. Translation initiation factors: a weak link in plant RNA virus infection. *Trends Plant Sci*, 2006, 11: 40–45. DOI: 10.1016/j.tplants.2005.11.004. —— 阐明辣椒 *pvr1/2*、豌豆 *sbm1*、大麦 *rym4/5* 等经典隐性抗病毒基因统一编码 `eIF4E/eIFiso4E` 自然界面点突变体的分子本质。
 7. Simon AE, Miller WA. 3' cap-independent translation enhancers of plant viruses. *Annu Rev Microbiol*, 2013, 67: 21–42. DOI: 10.1146/annurev-micro-092412-155609. —— 解析植物无帽正链 RNA 病毒利用多样化 `3'-CITE` 捕获起始因子并经长程亲吻环投送至 5' 端的机制。
 8. Wang J, Zhang X, Greene GH, Xu G, Dong X. PABP/purine-rich motif as an initiation module for cap-independent translation in pattern-triggered immunity. *Cell*, 2022, 185: 3186–3200. DOI: 10.1016/j.cell.2022.06.037. —— 阐明模式触发免疫中 `PABP` 结合前导区富嘌呤 `R-motif` 驱动抗病转录本选择性帽非依赖翻译起始的分子机制（姊妹篇见 Xu et al., *Nature*, 2017a, 545: 487–490, DOI: 10.1038/nature22371）。
-9. Xu G, Yuan M, Ai C, et al. uORF-mediated translation allows engineered plant disease resistance without fitness costs. *Nature*, 2017b, 545: 491–494. DOI: 10.1038/nature22372. —— 将拟南芥 *TBF1* 前导 `uORF` 翻译门控盒嵌合至 *AtNPR1* 前端导入水稻，开创无产量代价广谱抗病分子工程范式（本章图 11.1 工程原型）。
+9. Xu G, Yuan M, Ai C, et al. uORF-mediated translation allows engineered plant disease resistance without fitness costs. *Nature*, 2017b, 545: 491–494. DOI: 10.1038/nature22372. —— 将拟南芥 *TBF1* 前导 `uORF` 翻译门控盒嵌合至 *AtNPR1* 前端导入水稻，开创无产量代价广谱抗病分子工程范式（本章图 11.3 工程原型）。
 
 ---
 
