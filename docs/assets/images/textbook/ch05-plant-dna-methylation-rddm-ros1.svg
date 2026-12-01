@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 540" role="img" aria-label="植物三序列背景 DNA 甲基化维持网络、RdDM 从头甲基化与 ROS1 去甲基化流变仪">
+<defs>
+<marker id="arrT" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#163a4a"/></marker>
+<marker id="arrB" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#1f6880"/></marker>
+<marker id="arrG" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#236b48"/></marker>
+<marker id="arrO" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#c25915"/></marker>
+<marker id="arrP" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#683894"/></marker>
+<marker id="arrR" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#a82e2e"/></marker>
+<marker id="inhR" markerWidth="8" markerHeight="10" refX="4" refY="5" orient="auto"><line x1="4" y1="1" x2="4" y2="9" stroke="#a82e2e" stroke-width="2.4"/></marker>
+</defs>
+<rect x="0" y="0" width="1040" height="540" rx="12" fill="#ffffff" stroke="#cbd8df" stroke-width="1.5"/>
+<rect x="0" y="0" width="1040" height="46" rx="12" fill="#163a4a"/>
+<rect x="0" y="24" width="1040" height="22" fill="#163a4a"/>
+<text x="24" y="29" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">植物三序列背景 DNA 甲基化维持网络、RdDM 从头甲基化与 ROS1 去甲基化流变仪</text>
+<text x="1018" y="29" text-anchor="end" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="11.5" fill="#cfe4ed">Ch05 · Epigenome &amp; Priming</text>
+<rect x="20" y="58" width="330" height="442" rx="8" fill="#f5f9fb" stroke="#c6dae3" stroke-width="1.3"/>
+<text x="34" y="79" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">A. 复制后三种序列背景的维持甲基化</text>
+<rect x="38" y="94" width="294" height="104" rx="8" fill="#eaf3f6" stroke="#1f6880" stroke-width="1.4"/>
+<text x="185.0" y="115.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">对称 CG 背景：MET1 + VIM1/2/3</text>
+<text x="185.0" y="132.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">VIM 的 SRA 结构域识别半甲基化 CG</text>
+<text x="185.0" y="147.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">招募 MET1 在新生链对称胞嘧啶补甲基</text>
+<text x="185.0" y="162.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">基因体 CG 甲基化常见于中等组成型表达基因</text>
+<rect x="38" y="214" width="294" height="118" rx="8" fill="#e9f5ee" stroke="#236b48" stroke-width="1.4"/>
+<text x="185.0" y="235.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">对称 CHG 背景：CMT3 ⇄ SUVH4/5/6 自强化环</text>
+<text x="185.0" y="252.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">CMT3 通过 BAH/Chromo 识别 H3K9me2</text>
+<text x="185.0" y="267.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">催化 CHG 甲基化；SUVH4 (KYP) 识别 mCHG</text>
+<text x="185.0" y="282.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">反过来催化 H3K9me2，构成双标记正反馈锁</text>
+<rect x="38" y="348" width="294" height="132" rx="8" fill="#fff8ee" stroke="#c25915" stroke-width="1.4"/>
+<text x="185.0" y="369.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">非对称 CHH 背景：CMT2 vs DRM2 分工</text>
+<text x="185.0" y="386.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">无对称模板链可供半保留复制读取</text>
+<text x="185.0" y="401.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 异染色质长转座子内部：依赖 H3K9me2 招募 CMT2</text>
+<text x="185.0" y="416.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 常染色质边缘短转座子(近基因启动子)：</text>
+<text x="185.0" y="431.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">  严格依赖小 RNA 引导的 RdDM 持续从头重写</text>
+<rect x="366" y="58" width="654" height="266" rx="8" fill="#ffffff" stroke="#c6dae3" stroke-width="1.3"/>
+<text x="380" y="79" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">B. 植物特异双聚合酶 RdDM（RNA 介导的 DNA 甲基化）两臂协同通路</text>
+<rect x="386" y="94" width="285" height="95" rx="8" fill="#f3edf9" stroke="#683894" stroke-width="1.4"/>
+<text x="528.5" y="115.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">上游：siRNA 生物发生臂（Pol IV 臂）</text>
+<text x="528.5" y="132.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">SHH1 识别 H3K9me2 招募 Pol IV 转录短单链前体</text>
+<text x="528.5" y="147.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">共偶联 RDR2 立即合成 dsRNA → DCL3 切割为 24-nt siRNA</text>
+<text x="528.5" y="162.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">HEN1 甲基化后装载进细胞质 AGO4/AGO6 并入核</text>
+<rect x="710" y="94" width="290" height="95" rx="8" fill="#fbeeee" stroke="#a82e2e" stroke-width="1.4"/>
+<text x="855.0" y="115.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">下游：染色质靶向甲基化臂（Pol V 臂）</text>
+<text x="855.0" y="132.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">SUVH2/9 识别已有甲基化 DNA 招募 DDR 复合体与 Pol V</text>
+<text x="855.0" y="147.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">Pol V 合成挂在染色质上的长非编码支架 RNA</text>
+<text x="855.0" y="162.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">AGO4-siRNA 与支架 RNA 碱基配对，精准招募 DRM2</text>
+<path d="M671 142 H708" fill="none" stroke="#683894" stroke-width="2.2" marker-end="url(#arrP)"/>
+<rect x="386" y="206" width="614" height="98" rx="8" fill="#eef6f9" stroke="#163a4a" stroke-width="1.4"/>
+<text x="693.0" y="227.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">C. 甲基化—去甲基化流变仪（Methylstat）守护邻近转座子的免疫受体基因</text>
+<text x="693.0" y="244.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">许多 PRR/NLR（如 *RMG1*、*RLP43*）启动子紧邻转座子残迹：RdDM 防止转座子复活，而 5mC DNA 糖基化酶 ROS1 主动切除</text>
+<text x="693.0" y="259.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">蔓延至顺式元件区的 5mC（碱基切除修复替换为未甲基化 C）；同时 *ROS1* 自身启动子含甲基化传感元件 MEMS，甲基化高则激活 *ROS1* 转录。</text>
+<rect x="366" y="338" width="654" height="162" rx="8" fill="#fdfcf7" stroke="#ded6be" stroke-width="1.3"/>
+<text x="380" y="359" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">D. 免疫预激（Priming）的表观染色质印记与跨代遗传判读准则</text>
+<rect x="386" y="372" width="614" height="112" rx="8" fill="#fffaf0" stroke="#b87a19" stroke-width="1.4"/>
+<text x="693.0" y="393.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">体细胞 SAR 记忆 vs 真正跨代表观遗传（Transgenerational Epigenetic Inheritance）</text>
+<text x="693.0" y="410.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 初次侵染/NHP 诱导远端叶防御基因启动子预存 H3K4me2/me3、H3K9ac 与开放染色质，基态不耗能转录，二次挑战呈超快放大响应</text>
+<text x="693.0" y="425.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 严格验证跨代记忆必须传代至未胁迫 F2/F3 代（排除 F1 胚胎母体直接暴露效应），并通过全基因组测序排除新发遗传突变与转座子新插入</text>
+<text x="520.0" y="528" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#5a6d75">机制示意图：植物演化出 Pol IV 与 Pol V 两台专职核 RNA 聚合酶，实现序列特异的转座子精准监控与动态可塑性调节。</text>
+</svg>

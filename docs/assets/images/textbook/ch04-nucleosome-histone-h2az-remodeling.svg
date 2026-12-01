@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 510" role="img" aria-label="核小体组蛋白修饰调控逻辑与植物组蛋白变体 H2A.Z 的温度—免疫门控">
+<defs>
+<marker id="arrT" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#163a4a"/></marker>
+<marker id="arrB" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#1f6880"/></marker>
+<marker id="arrG" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#236b48"/></marker>
+<marker id="arrO" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#c25915"/></marker>
+<marker id="arrP" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#683894"/></marker>
+<marker id="arrR" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#a82e2e"/></marker>
+<marker id="inhR" markerWidth="8" markerHeight="10" refX="4" refY="5" orient="auto"><line x1="4" y1="1" x2="4" y2="9" stroke="#a82e2e" stroke-width="2.4"/></marker>
+</defs>
+<rect x="0" y="0" width="1040" height="510" rx="12" fill="#ffffff" stroke="#cbd8df" stroke-width="1.5"/>
+<rect x="0" y="0" width="1040" height="46" rx="12" fill="#163a4a"/>
+<rect x="0" y="24" width="1040" height="22" fill="#163a4a"/>
+<text x="24" y="29" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">核小体组蛋白修饰调控逻辑与植物组蛋白变体 H2A.Z 的温度—免疫门控</text>
+<text x="1018" y="29" text-anchor="end" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="11.5" fill="#cfe4ed">Ch04 · Chromatin &amp; H2A.Z</text>
+<rect x="20" y="60" width="500" height="410" rx="8" fill="#f5f9fb" stroke="#c6dae3" stroke-width="1.3"/>
+<text x="34" y="81" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">A. 组蛋白共价修饰的书写—擦除—阅读闭环</text>
+<rect x="42" y="96" width="138" height="108" rx="8" fill="#eaf3f6" stroke="#1f6880" stroke-width="1.4"/>
+<text x="111.0" y="117.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">Writers 书写器</text>
+<text x="111.0" y="134.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">HAT (乙酰转移酶)</text>
+<text x="111.0" y="149.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">SDG8 (H3K36me3)</text>
+<text x="111.0" y="164.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">ATX1 (H3K4me3)</text>
+<text x="111.0" y="179.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">PRC2 (H3K27me3)</text>
+<rect x="198" y="96" width="138" height="108" rx="8" fill="#fff8ee" stroke="#c25915" stroke-width="1.4"/>
+<text x="267.0" y="117.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">核小体核心颗粒</text>
+<text x="267.0" y="134.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">147 bp 左手超螺旋</text>
+<text x="267.0" y="149.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">H2A-H2B / H3-H4</text>
+<text x="267.0" y="164.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">赖氨酸正电荷中和</text>
+<text x="267.0" y="179.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">或提供特异停靠位</text>
+<rect x="354" y="96" width="144" height="108" rx="8" fill="#fbeeee" stroke="#a82e2e" stroke-width="1.4"/>
+<text x="426.0" y="117.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">Erasers 擦除器</text>
+<text x="426.0" y="134.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">HDA6 / HDA19</text>
+<text x="426.0" y="149.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">SRT2 (去乙酰化)</text>
+<text x="426.0" y="164.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">JMJ 家族与 LSD1</text>
+<text x="426.0" y="179.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">动态重置转录本底</text>
+<path d="M180 150 H196" fill="none" stroke="#1f6880" stroke-width="2.1" marker-end="url(#arrB)"/>
+<path d="M354 150 H338" fill="none" stroke="#a82e2e" stroke-width="2.1" marker-end="url(#arrR)"/>
+<path d="M267 204 V238" fill="none" stroke="#236b48" stroke-width="2.1" marker-end="url(#arrG)"/>
+<rect x="42" y="242" width="456" height="102" rx="8" fill="#e9f5ee" stroke="#236b48" stroke-width="1.4"/>
+<text x="270.0" y="263.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">Readers 阅读器结构域解码染色质状态</text>
+<text x="270.0" y="280.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 激活态标记：H3K9ac / H3K27ac（Bromodomain 识别）+ TSS 下游 +1 核小体 H3K4me3（PHD 指识别）</text>
+<text x="270.0" y="295.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 兼性异染色质：H3K27me3（Polycomb 通路 LHP1 识别，锁死发育与次生代谢基因簇）</text>
+<text x="270.0" y="310.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 组成型异染色质：H3K9me2（SUVH4/KYP 书写，与植物 CHG 甲基化形成正反馈环沉默转座子）</text>
+<rect x="42" y="358" width="456" height="94" rx="8" fill="#f3edf9" stroke="#683894" stroke-width="1.4"/>
+<text x="270.0" y="379.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">ATP 依赖型染色质重塑机器（DNA 易位酶马达）</text>
+<text x="270.0" y="396.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• SWI/SNF（BRM/SYD）：滑移或驱逐核小体暴露顺式元件；SWR1（PIE1/ARP6）：专职将经典 H2A 置换为变体 H2A.Z</text>
+<rect x="538" y="60" width="482" height="410" rx="8" fill="#ffffff" stroke="#c6dae3" stroke-width="1.3"/>
+<text x="552" y="81" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">B. +1 核小体 H2A.Z 动态驱逐耦合环境温度与免疫响应</text>
+<rect x="562" y="102" width="434" height="148" rx="8" fill="#eaf3f6" stroke="#1f6880" stroke-width="1.4"/>
+<text x="779.0" y="123.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">18–22 °C 凉爽稳态：SWR1/ARP6 沉积 H2A.Z 紧锁启动子近端</text>
+<text x="779.0" y="140.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• +1 核小体富含 H2A.Z，稳定核小体包裹并抑制无病原时的本底泄漏转录</text>
+<text x="779.0" y="155.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 病原触发信号后，特异转录因子协同重塑复合物重排核小体，实现高信噪比诱导</text>
+<text x="779.0" y="170.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 若敲除 *arp6* 导致全基因组 H2A.Z 丢失，部分植株出现类高温生长与免疫表达紊乱</text>
+<path d="M779 250 V284" fill="none" stroke="#c25915" stroke-width="2.4" marker-end="url(#arrO)"/>
+<text x="792" y="272" text-anchor="start" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="700" fill="#c25915">升温 (27–28 °C) 或热/免疫重塑因子介入</text>
+<rect x="562" y="288" width="434" height="160" rx="8" fill="#fff8ee" stroke="#c25915" stroke-width="1.4"/>
+<text x="779.0" y="309.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">28 °C 温暖环境：INO80 / PIF4-HSFA 协同驱逐 H2A.Z 与权衡重编程</text>
+<text x="779.0" y="326.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 启动子区 H2A.Z 占有率下降，开放热形态建成基因（如生长素合成）的 Pol II 通行</text>
+<text x="779.0" y="341.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 同时温度升高削弱水杨酸主控因子 SARD1/CBP60g 凝聚组装与部分 TNL 核内信号复合体</text>
+<text x="779.0" y="356.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 揭示植物“高温抑抗”并非单一蛋白热变性，而是染色质可及性与相分离网络的系统切换</text>
+<text x="520.0" y="498" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#5a6d75">机制示意图：组蛋白修饰本身不直接合成 RNA，而是通过改变核小体动力学与招募效应复合体调控转录能垒。</text>
+</svg>

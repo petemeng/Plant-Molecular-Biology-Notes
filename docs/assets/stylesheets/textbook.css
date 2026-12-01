@@ -1,0 +1,449 @@
+/* ==========================================================================
+   《植物分子生物学》v1.0 现代学术教材排版系统（深墨青蓝配色 · 兼容深浅双色与离线整书）
+   ========================================================================== */
+
+:root,
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #163a4a;
+  --md-primary-fg-color--light: #21667d;
+  --md-primary-fg-color--dark: #0e2631;
+  --md-accent-fg-color: #1f6880;
+  --book-primary: #163a4a;
+  --book-accent: #1f6880;
+  --book-accent-soft: #eaf3f6;
+  --book-surface: #faf9f6;
+  --book-card: #ffffff;
+  --book-border: #cfdce2;
+  --book-text: #1f292e;
+  --book-muted: #52656e;
+  --book-table-head: #163a4a;
+  --book-table-hover: #f1f6f8;
+  --book-cognition-bg: #fdf8eb;
+  --book-cognition-border: #d49b17;
+  --book-milestone-bg: #ebf4f7;
+  --book-milestone-border: #1f6880;
+  --book-question-bg: #f5eff9;
+  --book-question-border: #6a2c91;
+  --font-serif: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif;
+  --font-sans: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Source Code Pro", Consolas, monospace;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #183645;
+  --md-primary-fg-color--light: #21667d;
+  --md-primary-fg-color--dark: #10242e;
+  --md-accent-fg-color: #7cc4db;
+  --book-primary: #7cc4db;
+  --book-accent: #52adc9;
+  --book-accent-soft: rgba(82, 173, 201, 0.14);
+  --book-surface: #161b1e;
+  --book-card: #1e2529;
+  --book-border: #313e45;
+  --book-text: #e3ebef;
+  --book-muted: #9eb1ba;
+  --book-table-head: #1f4659;
+  --book-table-hover: rgba(124, 196, 219, 0.08);
+  --book-cognition-bg: rgba(212, 155, 23, 0.12);
+  --book-cognition-border: #e5b546;
+  --book-milestone-bg: rgba(31, 104, 128, 0.18);
+  --book-milestone-border: #52adc9;
+  --book-question-bg: rgba(168, 98, 201, 0.14);
+  --book-question-border: #ba68c8;
+}
+
+[data-md-color-scheme="default"] body {
+  background-color: var(--book-surface);
+}
+
+.md-typeset {
+  font-family: var(--font-serif);
+  font-size: 0.84rem;
+  line-height: 1.88;
+  color: var(--book-text);
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  font-family: var(--font-sans);
+  color: var(--book-primary);
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+.md-typeset h1 {
+  font-size: 1.72rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 3px solid var(--book-primary);
+  margin-bottom: 1.2rem;
+}
+
+.md-typeset h2 {
+  font-size: 1.24rem;
+  margin-top: 2.3rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--book-border);
+}
+
+.md-typeset h3 {
+  font-size: 1.02rem;
+  margin-top: 1.6rem;
+}
+
+.md-typeset p {
+  margin: 0.78em 0 1.08em;
+}
+
+.md-typeset code {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+}
+
+/* 章节副标题导语块 */
+.md-typeset blockquote {
+  border-left: 4px solid var(--book-accent);
+  background: var(--book-accent-soft);
+  padding: 0.7rem 1.1rem;
+  border-radius: 0 6px 6px 0;
+  color: var(--book-text);
+}
+
+/* 响应式学术表格 */
+.md-typeset table:not([class]) {
+  display: block;
+  overflow-x: auto;
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  line-height: 1.55;
+  margin: 1.2rem 0 1.5rem;
+  border-radius: 6px;
+}
+
+.md-typeset table:not([class]) th {
+  background: var(--book-table-head);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.6rem 0.85rem;
+  white-space: nowrap;
+}
+
+.md-typeset table:not([class]) td {
+  padding: 0.55rem 0.85rem;
+  border-bottom: 1px solid var(--book-border);
+  vertical-align: top;
+}
+
+.md-typeset table:not([class]) tbody tr:hover {
+  background: var(--book-table-hover);
+}
+
+/* 原生 Admonition / Details 教材化视觉定制 */
+.md-typeset .admonition,
+.md-typeset details {
+  font-family: var(--font-sans);
+  font-size: 0.79rem;
+  line-height: 1.72;
+  border-radius: 6px;
+  border-width: 0 0 0 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  margin: 1.25rem 0;
+}
+
+.md-typeset .admonition.abstract,
+.md-typeset details.abstract {
+  background: var(--book-accent-soft);
+  border-left-color: var(--book-accent);
+}
+
+.md-typeset .admonition.info,
+.md-typeset details.info,
+.md-typeset .admonition.warning,
+.md-typeset details.warning {
+  background: var(--book-cognition-bg);
+  border-left-color: var(--book-cognition-border);
+}
+
+.md-typeset .admonition.tip,
+.md-typeset details.tip,
+.md-typeset .admonition.example,
+.md-typeset details.example {
+  background: var(--book-milestone-bg);
+  border-left-color: var(--book-milestone-border);
+}
+
+.md-typeset .admonition.question,
+.md-typeset details.question {
+  background: var(--book-question-bg);
+  border-left-color: var(--book-question-border);
+}
+
+.md-typeset summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* 教材矢量插图与图谱展示框 */
+.md-typeset img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.md-typeset img[src$=".svg"] {
+  display: block;
+  margin: 1.2rem auto 0.5rem;
+  padding: 0.75rem;
+  background: #ffffff;
+  border: 1px solid var(--book-border);
+  border-radius: 8px;
+}
+
+[data-md-color-scheme="slate"] .md-typeset img[src$=".svg"] {
+  background: #f7fafb;
+  border-color: #364954;
+}
+
+.md-typeset .paper-figure-open {
+  display: block;
+  width: 100%;
+  margin: 1.1rem 0 0.5rem;
+  padding: 0.6rem;
+  border: 1px solid var(--book-border);
+  border-radius: 8px;
+  background: #ffffff;
+  cursor: zoom-in;
+  text-align: center;
+}
+
+.md-typeset .paper-figure-open:focus-visible {
+  outline: 3px solid var(--book-accent);
+  outline-offset: 3px;
+}
+
+/* 图谱高清放大灯箱 */
+.paper-viewer {
+  width: min(1400px, 96vw);
+  max-width: 96vw;
+  height: 94vh;
+  max-height: 94vh;
+  padding: 0;
+  border: 1px solid #6e92a1;
+  border-radius: 8px;
+  color: #1f292e;
+  background: #ffffff;
+}
+
+.paper-viewer[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.paper-viewer::backdrop {
+  background: rgba(14, 32, 42, 0.8);
+}
+
+.paper-viewer-toolbar {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+  padding: 0.6rem;
+  background: #eaf2f5;
+  font: 14px/1.5 var(--font-sans);
+}
+
+.paper-viewer-toolbar button {
+  padding: 0.4rem 0.65rem;
+  border: 1px solid #6e92a1;
+  border-radius: 4px;
+  background: #ffffff;
+  cursor: pointer;
+  color: #163a4a;
+  font: inherit;
+}
+
+.paper-viewer-toolbar [data-action="close"] {
+  margin-left: auto;
+}
+
+.paper-viewer-caption {
+  flex-shrink: 0;
+  margin: 0;
+  padding: 0.5rem 0.8rem;
+  font: 13px/1.6 var(--font-sans);
+}
+
+.paper-viewer-canvas {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 12px;
+  background: #eff3f5;
+  overscroll-behavior: contain;
+}
+
+.paper-viewer-canvas img {
+  display: block;
+  max-width: none;
+  height: auto;
+  background: #ffffff;
+}
+
+/* 分子工具箱与术语表实时检索栏 */
+.md-typeset .toolkit-search-bar {
+  background: var(--book-accent-soft);
+  border: 1px solid var(--book-border);
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+  margin: 1.2rem 0;
+  font-family: var(--font-sans);
+}
+
+.md-typeset .toolkit-search-bar label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.md-typeset .toolkit-search-bar input {
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+  background: var(--book-card);
+  color: var(--book-text);
+  border: 1px solid var(--book-border);
+  border-radius: 5px;
+  font: inherit;
+}
+
+.md-typeset .toolkit-search-bar p {
+  margin: 0.45rem 0 0;
+  font-size: 0.74rem;
+  color: var(--book-muted);
+}
+
+.md-typeset tr[hidden] {
+  display: none !important;
+}
+
+/* 顶部导航栏折行保护 */
+.md-tabs__list {
+  flex-wrap: wrap;
+  row-gap: 0.1rem;
+}
+
+.md-tabs__item {
+  height: auto;
+}
+
+.md-tabs__link {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  margin-top: 0.55rem;
+  margin-bottom: 0.55rem;
+}
+
+/* 首页四大核心板块直达卡片矩阵 */
+.md-typeset .quick-entry-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin: 1.15rem 0 1.4rem;
+  font-family: var(--font-sans);
+}
+
+.md-typeset .quick-entry-card {
+  background: var(--book-card);
+  border: 1px solid var(--book-border);
+  border-top: 3px solid var(--book-primary);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.md-typeset .quick-entry-card h3 {
+  margin: 0 0 0.35rem;
+  font-size: 0.92rem;
+  color: var(--book-primary);
+}
+
+.md-typeset .quick-entry-card p {
+  margin: 0;
+  font-size: 0.76rem;
+  line-height: 1.6;
+  color: var(--book-muted);
+}
+
+@media (max-width: 720px) {
+  .md-typeset .quick-entry-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 保持桌面端左右双栏可见 */
+@media screen and (min-width: 60em) {
+  .md-sidebar--primary {
+    display: block !important;
+  }
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--secondary {
+    display: block !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .md-typeset {
+    font-size: 0.83rem;
+  }
+  .md-typeset h1 {
+    font-size: 1.4rem;
+  }
+  .md-typeset table:not([class]) {
+    font-size: 0.74rem;
+  }
+}
+
+@media print {
+  .paper-viewer,
+  .toolkit-search-bar,
+  .md-header,
+  .md-tabs,
+  .md-sidebar,
+  .md-footer,
+  .md-top,
+  .md-content__button {
+    display: none !important;
+  }
+  .md-typeset .paper-figure-open {
+    border: 0;
+    padding: 0;
+  }
+  .md-typeset tr[hidden] {
+    display: table-row !important;
+  }
+  .md-typeset {
+    font-size: 10.5pt;
+    line-height: 1.72;
+    color: #000;
+  }
+  .md-typeset h2,
+  .md-typeset h3 {
+    break-after: avoid;
+  }
+  .md-typeset tr,
+  .md-typeset img {
+    break-inside: avoid;
+  }
+  .md-typeset a {
+    color: inherit;
+    text-decoration: none;
+  }
+}

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 530" role="img" aria-label="跨膜受体内质网 N-糖基化折叠质控循环（ERQC）与胞质 NLR 分子伴侣网络">
+<defs>
+<marker id="arrT" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#163a4a"/></marker>
+<marker id="arrB" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#1f6880"/></marker>
+<marker id="arrG" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#236b48"/></marker>
+<marker id="arrO" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#c25915"/></marker>
+<marker id="arrP" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#683894"/></marker>
+<marker id="arrR" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#a82e2e"/></marker>
+<marker id="inhR" markerWidth="8" markerHeight="10" refX="4" refY="5" orient="auto"><line x1="4" y1="1" x2="4" y2="9" stroke="#a82e2e" stroke-width="2.4"/></marker>
+</defs>
+<rect x="0" y="0" width="1040" height="530" rx="12" fill="#ffffff" stroke="#cbd8df" stroke-width="1.5"/>
+<rect x="0" y="0" width="1040" height="46" rx="12" fill="#163a4a"/>
+<rect x="0" y="24" width="1040" height="22" fill="#163a4a"/>
+<text x="24" y="29" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">跨膜受体内质网 N-糖基化折叠质控循环（ERQC）与胞质 NLR 分子伴侣网络</text>
+<text x="1018" y="29" text-anchor="end" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="11.5" fill="#cfe4ed">Ch12 · ERQC &amp; HSP90-RAR1-SGT1</text>
+<rect x="20" y="58" width="535" height="432" rx="8" fill="#f5f9fb" stroke="#c6dae3" stroke-width="1.3"/>
+<text x="34" y="79" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">A. 内质网腔 CNX/CRT–UGGT 糖蛋白折叠质控循环（为何 EFR 敏感而 FLS2 耐受）</text>
+<rect x="42" y="94" width="225" height="76" rx="8" fill="#eaf3f6" stroke="#1f6880" stroke-width="1.4"/>
+<text x="154.5" y="115.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">1. Sec61 共翻译转运 + OST 糖基化</text>
+<text x="154.5" y="132.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">信号肽引导新生 LRR 链入内质网腔</text>
+<text x="154.5" y="147.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">Asn-X-Ser/Thr 挂上 Glc3Man9GlcNAc2</text>
+<rect x="305" y="94" width="228" height="76" rx="8" fill="#e9f5ee" stroke="#236b48" stroke-width="1.4"/>
+<text x="419.0" y="115.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">2. 葡萄糖苷酶 I/II 修剪至单葡糖态</text>
+<text x="419.0" y="132.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">切除两分子末端葡萄糖生 Glc1Man9</text>
+<text x="419.0" y="147.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">特异被凝集素伴侣 CRT3 / CNX 捕获折叠</text>
+<path d="M267 132 H303" fill="none" stroke="#1f6880" stroke-width="2.1" marker-end="url(#arrB)"/>
+<rect x="165" y="198" width="250" height="88" rx="8" fill="#fff8ee" stroke="#c25915" stroke-width="1.4"/>
+<text x="290.0" y="219.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">3. 折叠传感器 UGGT 的构象质检分流</text>
+<text x="290.0" y="236.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">葡萄糖苷酶 II 切去末个 Glc 后：</text>
+<text x="290.0" y="251.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 若已正确折叠 → 经 COPII 囊泡出内质网赴质膜</text>
+<text x="290.0" y="266.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 若仍暴露疏水斑块 → UGGT 重新补加单分子 Glc 返回 CRT3</text>
+<path d="M415 170 L345 196" fill="none" stroke="#236b48" stroke-width="2.1" marker-end="url(#arrG)"/>
+<rect x="42" y="314" width="232" height="152" rx="8" fill="#e9f5ee" stroke="#236b48" stroke-width="1.4"/>
+<text x="158.0" y="335.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">正确折叠：抵达质膜行使其识别功能</text>
+<text x="158.0" y="352.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• FLS2（古老保守受体）：氨基酸序列热力学自折叠能力强，在 *crt3* 或 *uggt* 突变体中仍能部分折叠上膜</text>
+<text x="158.0" y="367.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• EFR（十字花科新近演化受体）：构象成熟高度依赖 CRT3–ERD2b–SDF2 伴侣，突变后完全无法上膜</text>
+<rect x="294" y="314" width="239" height="152" rx="8" fill="#fbeeee" stroke="#a82e2e" stroke-width="1.4"/>
+<text x="413.5" y="335.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">持续折叠失败：甘露糖修剪入 ERAD</text>
+<text x="413.5" y="352.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• MNS4/MNS5 切除特定甘露糖残基暴露销毁信号</text>
+<text x="413.5" y="367.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 经逆向转运通道抽回细胞质泛素化降解</text>
+<text x="413.5" y="382.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 过量堆积触发 IRE1 胞质剪接 *bZIP60* 启动 UPR</text>
+<path d="M235 286 L180 312" fill="none" stroke="#236b48" stroke-width="2.1" marker-end="url(#arrG)"/>
+<path d="M345 286 L390 312" fill="none" stroke="#a82e2e" stroke-width="2.1" marker-end="url(#arrR)"/>
+<rect x="572" y="58" width="448" height="432" rx="8" fill="#ffffff" stroke="#c6dae3" stroke-width="1.3"/>
+<text x="586" y="79" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">B. 胞质 HSP90–RAR1–SGT1 三元伴侣维持 NLR 感受态稳态</text>
+<rect x="594" y="98" width="404" height="118" rx="8" fill="#f3edf9" stroke="#683894" stroke-width="1.4"/>
+<text x="796.0" y="119.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">三元伴侣复合物的结构域精密咬合</text>
+<text x="796.0" y="136.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• HSP90（二聚体 ATPase 分子夹）：结合 NLR 的 NB-ARC 与 LRR 界面</text>
+<text x="796.0" y="151.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• RAR1（含两个锌结合 CHORD 结构域）：桥接 HSP90 N端与 SGT1 CS 结构域</text>
+<text x="796.0" y="166.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• SGT1（TPR–CS–SGS 三域）：兼具伴侣协同（稳态维持）与联系 SCF 泛素连接酶（周转清除）双重身份</text>
+<rect x="594" y="238" width="404" height="116" rx="8" fill="#fdf8eb" stroke="#d49b17" stroke-width="1.4"/>
+<text x="796.0" y="259.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">热力学“金发姑娘区间（Goldilocks Zone）”约束</text>
+<text x="796.0" y="276.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• NLR 必须维持在低能垒自抑制亚稳态：折叠过松则聚集被降解（*rar1* 突变致 RPM1/Rx 蛋白丰度暴跌丧失抗性）</text>
+<text x="796.0" y="291.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 若自抑制被点突变过度削弱或 SGT1 介导的周转受损，则跨越能垒发生无配体自激活</text>
+<rect x="594" y="372" width="404" height="94" rx="8" fill="#eaf3f6" stroke="#1f6880" stroke-width="1.4"/>
+<text x="796.0" y="393.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">跨科作物基因工程的伴侣兼容性启示</text>
+<text x="796.0" y="410.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">将十字花科 *EFR* 转入茄科本氏烟或禾本科作物时，须确保受体宿主的内质网糖基化质控系统能够支持其折叠上膜。</text>
+<text x="520.0" y="518" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#5a6d75">机制示意图：表面 PRR 经内质网分泌途径由糖链编码质控，胞内 NLR 留驻细胞质由 HSP90-RAR1-SGT1 机器控稳。</text>
+</svg>

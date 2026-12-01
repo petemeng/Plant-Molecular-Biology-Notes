@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 530" role="img" aria-label="植物内膜系统 TGN/EE 双重枢纽、受体配体诱导内吞降解与极性 SNARE 外泌">
+<defs>
+<marker id="arrT" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#163a4a"/></marker>
+<marker id="arrB" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#1f6880"/></marker>
+<marker id="arrG" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#236b48"/></marker>
+<marker id="arrO" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#c25915"/></marker>
+<marker id="arrP" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#683894"/></marker>
+<marker id="arrR" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#a82e2e"/></marker>
+<marker id="inhR" markerWidth="8" markerHeight="10" refX="4" refY="5" orient="auto"><line x1="4" y1="1" x2="4" y2="9" stroke="#a82e2e" stroke-width="2.4"/></marker>
+</defs>
+<rect x="0" y="0" width="1040" height="530" rx="12" fill="#ffffff" stroke="#cbd8df" stroke-width="1.5"/>
+<rect x="0" y="0" width="1040" height="46" rx="12" fill="#163a4a"/>
+<rect x="0" y="24" width="1040" height="22" fill="#163a4a"/>
+<text x="24" y="29" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">植物内膜系统 TGN/EE 双重枢纽、受体配体诱导内吞降解与极性 SNARE 外泌</text>
+<text x="1018" y="29" text-anchor="end" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="11.5" fill="#cfe4ed">Ch16 · Membrane Trafficking</text>
+<rect x="20" y="58" width="1000" height="70" rx="8" fill="#eef6f2" stroke="#bcd8c9" stroke-width="1.3"/>
+<text x="34" y="79" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">质外体与病原穿透界面（Apoplast / Fungal Penetration Peg）</text>
+<rect x="20" y="128" width="1000" height="34" rx="0" fill="#ebd4a7" stroke="#b59148" stroke-width="1.3"/>
+<text x="34" y="149" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">质膜（Plasma Membrane · PI(4)P / PI(4,5)P2 富集 &amp; Remorin/Flotillin 固醇纳米微区）</text>
+<rect x="20" y="162" width="1000" height="330" rx="8" fill="#fafbfc" stroke="#cfdce2" stroke-width="1.3"/>
+<text x="34" y="183" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">细胞质内膜囊泡分选网络（Cytosol）</text>
+<rect x="48" y="188" width="275" height="118" rx="8" fill="#eaf3f6" stroke="#1f6880" stroke-width="1.4"/>
+<text x="185.5" y="209.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">1. 配体激活态 FLS2 的内吞信号衰减臂</text>
+<text x="185.5" y="226.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 静息态 FLS2 经组成型内吞与再循环维持膜表面丰度</text>
+<text x="185.5" y="241.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 结合 flg22 并经 BAK1/PUB12/13 修饰后，经网格蛋白(CME)</text>
+<text x="185.5" y="256.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">  及动力蛋白 DRP2B 剪切入胞，汇入 TGN/EE</text>
+<text x="185.5" y="271.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• ESCRT 复合体识别泛素信号将其分选入多泡体(MVB)腔内小泡</text>
+<rect x="378" y="224" width="278" height="110" rx="8" fill="#fff8ee" stroke="#c25915" stroke-width="1.4"/>
+<text x="517.0" y="245.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">植物特有核心交汇站：TGN / EE</text>
+<text x="517.0" y="262.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">高尔基体反面管网同时充当早期内体（区别于动物独立 EE）：</text>
+<text x="517.0" y="277.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">精准分流『新合成上膜蛋白』『再循环受体』与『送往液泡降解货物』</text>
+<text x="517.0" y="292.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">（注：Brefeldin A 在拟南芥根部形成 BFA 小体即阻断 ARF-GEF）</text>
+<rect x="708" y="188" width="286" height="124" rx="8" fill="#e9f5ee" stroke="#236b48" stroke-width="1.4"/>
+<text x="851.0" y="209.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">2. 极性防御外泌臂（PEN1 SNARE 四螺旋束拉链）</text>
+<text x="851.0" y="226.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• TGN 分泌囊泡携带 R-SNARE（VAMP721/722）定向运往侵染点</text>
+<text x="851.0" y="241.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 与质膜靶位 Qa-SNARE（PEN1/SYP121）及 Qb/Qc（SNAP33）</text>
+<text x="851.0" y="256.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">  拉链式拧成极稳定的反式四螺旋束，克服脂膜排斥能垒融合</text>
+<text x="851.0" y="271.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 定向倾倒胼胝质前体、抗菌肽与含 sRNA 胞外囊泡构筑乳突</text>
+<rect x="195" y="366" width="300" height="104" rx="8" fill="#f3edf9" stroke="#683894" stroke-width="1.4"/>
+<text x="345.0" y="387.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">中央液泡（Lytic Vacuole · pH 5.2–5.5）</text>
+<text x="345.0" y="404.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">MVB 外膜与液泡膜融合，腔内小泡连同激活态 FLS2</text>
+<text x="345.0" y="419.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">被酸性水解酶彻底降解，实现表面受体脱敏与周转重置</text>
+<text x="345.0" y="434.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">（Concanamycin A 抑制 V-ATPase 可使降解货物在液泡显影堆积）</text>
+<rect x="545" y="366" width="448" height="104" rx="8" fill="#f5f9fb" stroke="#163a4a" stroke-width="1.4"/>
+<text x="769.0" y="387.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">内质网—高尔基体正向生物合成给养臂（ER → COPII → Golgi）</text>
+<text x="769.0" y="404.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">新合成并经 ERQC 质检合格的 PRR、细胞壁修饰酶与 PR1 防御蛋白经 Sar1-COPII 出芽进入高尔基体，</text>
+<text x="769.0" y="419.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">完成复杂植物 N-聚糖高尔基体修饰（β1,2-木糖与核心 α1,3-岩藻糖）后输送至 TGN/EE 枢纽。</text>
+<path d="M323 255 L376 270" fill="none" stroke="#1f6880" stroke-width="2.1" marker-end="url(#arrB)"/>
+<path d="M445 334 L365 364" fill="none" stroke="#683894" stroke-width="2.1" marker-end="url(#arrP)"/>
+<path d="M656 265 L706 250" fill="none" stroke="#236b48" stroke-width="2.1" marker-end="url(#arrG)"/>
+<path d="M850 188 V126" fill="none" stroke="#236b48" stroke-width="2.6" marker-end="url(#arrG)"/>
+<path d="M185 128 V186" fill="none" stroke="#1f6880" stroke-width="2.6" marker-end="url(#arrB)"/>
+<text x="520.0" y="518" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#5a6d75">细胞生物学拓扑图：动物细胞的 TGN 与早期内体（EE）在空间上分离，而植物细胞将二者高度整合于同一动态细胞器 TGN/EE。</text>
+</svg>

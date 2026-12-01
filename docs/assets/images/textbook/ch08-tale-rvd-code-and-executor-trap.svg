@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 520" role="img" aria-label="黄单胞菌 TALE 效应子串联重复大沟识别密码与植物“陷阱启动子”抗病工程">
+<defs>
+<marker id="arrT" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#163a4a"/></marker>
+<marker id="arrB" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#1f6880"/></marker>
+<marker id="arrG" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#236b48"/></marker>
+<marker id="arrO" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#c25915"/></marker>
+<marker id="arrP" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#683894"/></marker>
+<marker id="arrR" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#a82e2e"/></marker>
+<marker id="inhR" markerWidth="8" markerHeight="10" refX="4" refY="5" orient="auto"><line x1="4" y1="1" x2="4" y2="9" stroke="#a82e2e" stroke-width="2.4"/></marker>
+</defs>
+<rect x="0" y="0" width="1040" height="520" rx="12" fill="#ffffff" stroke="#cbd8df" stroke-width="1.5"/>
+<rect x="0" y="0" width="1040" height="46" rx="12" fill="#163a4a"/>
+<rect x="0" y="24" width="1040" height="22" fill="#163a4a"/>
+<text x="24" y="29" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">黄单胞菌 TALE 效应子串联重复大沟识别密码与植物“陷阱启动子”抗病工程</text>
+<text x="1018" y="29" text-anchor="end" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="11.5" fill="#cfe4ed">Ch08 · TALE RVD Code</text>
+<rect x="20" y="60" width="535" height="420" rx="8" fill="#f5f9fb" stroke="#c6dae3" stroke-width="1.3"/>
+<text x="34" y="81" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">A. TALE 中央 34-aa 串联重复超螺旋与第 12/13 位 RVD 单碱基密码</text>
+<rect x="40" y="96" width="495" height="110" rx="8" fill="#eaf3f6" stroke="#1f6880" stroke-width="1.4"/>
+<text x="287.5" y="117.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">TALE 三段式蛋白架构（经细菌 III 型分泌系统注入植物并凭 C端 NLS 入核）</text>
+<text x="287.5" y="134.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">N端分泌与 T0 胸腺嘧啶识别区 ── [12–30 个近乎全同的 34-aa 双螺旋串联重复] ── C端 NLS + 酸性激活域(AD)</text>
+<text x="287.5" y="149.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">每个 34-aa 重复折成两段 α-螺旋，中间环区第 12 位残基稳定环构象，第 13 位残基伸入 DNA 大沟特异识别编码链碱基</text>
+<rect x="40" y="222" width="495" height="48" rx="6" fill="#ffffff" stroke="#1f6880" stroke-width="1.3"/>
+<rect x="51.0" y="233.0" width="134" height="26" rx="13.0" fill="#1f6880"/>
+<text x="118" y="250" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">HD (His12-Asp13)</text>
+<text x="196" y="250" text-anchor="start" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="400" fill="#26363d">Asp13 羧基接受胞嘧啶 N4 氨基氢键</text>
+<rect x="415.0" y="233.0" width="110" height="26" rx="13.0" fill="#f0f5f7" stroke="#1f6880" stroke-width="1.2"/>
+<text x="470" y="250" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="700" fill="#1f6880">特异识别 C</text>
+<rect x="40" y="280" width="495" height="48" rx="6" fill="#ffffff" stroke="#236b48" stroke-width="1.3"/>
+<rect x="51.0" y="291.0" width="134" height="26" rx="13.0" fill="#236b48"/>
+<text x="118" y="308" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">NI (Asn12-Ile13)</text>
+<text x="196" y="308" text-anchor="start" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="400" fill="#26363d">Ile13 疏水侧链排斥其它碱基并配适腺嘌呤</text>
+<rect x="415.0" y="291.0" width="110" height="26" rx="13.0" fill="#f0f5f7" stroke="#236b48" stroke-width="1.2"/>
+<text x="470" y="308" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="700" fill="#236b48">特异识别 A</text>
+<rect x="40" y="338" width="495" height="48" rx="6" fill="#ffffff" stroke="#c25915" stroke-width="1.3"/>
+<rect x="51.0" y="349.0" width="134" height="26" rx="13.0" fill="#c25915"/>
+<text x="118" y="366" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">NG (Asn12-Gly13)</text>
+<text x="196" y="366" text-anchor="start" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="400" fill="#26363d">Gly13 无侧链消除空间碰撞容纳 C5 甲基</text>
+<rect x="415.0" y="349.0" width="110" height="26" rx="13.0" fill="#f0f5f7" stroke="#c25915" stroke-width="1.2"/>
+<text x="470" y="366" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="700" fill="#c25915">特异识别 T (及 5mC)</text>
+<rect x="40" y="396" width="495" height="48" rx="6" fill="#ffffff" stroke="#683894" stroke-width="1.3"/>
+<rect x="51.0" y="407.0" width="134" height="26" rx="13.0" fill="#683894"/>
+<text x="118" y="424" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">NN (Asn12-Asn13)</text>
+<text x="196" y="424" text-anchor="start" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="400" fill="#26363d">Asn13 酰胺与嘌呤环 N7 形成氢键</text>
+<rect x="415.0" y="407.0" width="110" height="26" rx="13.0" fill="#f0f5f7" stroke="#683894" stroke-width="1.2"/>
+<text x="470" y="424" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="700" fill="#683894">识别 G / A (NH 专识 G)</text>
+<rect x="572" y="60" width="448" height="420" rx="8" fill="#ffffff" stroke="#c6dae3" stroke-width="1.3"/>
+<text x="586" y="81" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">B. 进化攻防反转：感病基因劫持 vs 宿主诱饵启动子抗病</text>
+<rect x="592" y="98" width="408" height="124" rx="8" fill="#fbeeee" stroke="#a82e2e" stroke-width="1.4"/>
+<text x="796.0" y="119.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">1. 病原菌毒力策略：激活宿主感病基因 *SWEET*</text>
+<text x="796.0" y="136.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">白叶枯病菌 PthXo1 / AvrXa7 精准结合水稻 *OsSWEET11/14* 启动子 EBE，</text>
+<text x="796.0" y="151.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">强行招募宿主 Pol II 表达糖外排通道，向质外体倾倒蔗糖供菌体繁殖。</text>
+<rect x="592" y="236" width="408" height="114" rx="8" fill="#e9f5ee" stroke="#236b48" stroke-width="1.4"/>
+<text x="796.0" y="257.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">2. 植物天然反制：演化出陷阱启动子执行抗病基因（Executor R）</text>
+<text x="796.0" y="274.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">水稻 *Xa27* / *Xa10* 或辣椒 *Bs3* 在编码毒性成孔/黄素单加氧酶上游</text>
+<text x="796.0" y="289.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">埋设与病原 TALE 精确匹配的诱饵 EBE → 病原注入 TALE 即触发局部自杀抗病。</text>
+<rect x="592" y="364" width="408" height="98" rx="8" fill="#fff8ee" stroke="#c25915" stroke-width="1.4"/>
+<text x="796.0" y="385.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">3. 现代基因编辑育种应用</text>
+<text x="796.0" y="402.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• CRISPR 精准删改 *OsSWEET11/13/14* 启动子 EBE（保留内源 TATA 与花粉表达）</text>
+<text x="796.0" y="417.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 或在单个内源执行基因上游串联组装多个人工 EBE 陷阱盒实现广谱抗性</text>
+<text x="520.0" y="508" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#5a6d75">结构与进化示意图：TALE 的“一重复对一碱基”线性密码既解释了植物病理学特异互作，也奠定了 TALEN 基因编辑工具基础。</text>
+</svg>

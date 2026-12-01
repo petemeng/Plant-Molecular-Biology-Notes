@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 530" role="img" aria-label="蛋白质半胱氨酸氧化还原构象开关与病原效应子催化的四大非常规共价修饰">
+<defs>
+<marker id="arrT" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#163a4a"/></marker>
+<marker id="arrB" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#1f6880"/></marker>
+<marker id="arrG" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#236b48"/></marker>
+<marker id="arrO" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#c25915"/></marker>
+<marker id="arrP" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#683894"/></marker>
+<marker id="arrR" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#a82e2e"/></marker>
+<marker id="inhR" markerWidth="8" markerHeight="10" refX="4" refY="5" orient="auto"><line x1="4" y1="1" x2="4" y2="9" stroke="#a82e2e" stroke-width="2.4"/></marker>
+</defs>
+<rect x="0" y="0" width="1040" height="530" rx="12" fill="#ffffff" stroke="#cbd8df" stroke-width="1.5"/>
+<rect x="0" y="0" width="1040" height="46" rx="12" fill="#163a4a"/>
+<rect x="0" y="24" width="1040" height="22" fill="#163a4a"/>
+<text x="24" y="29" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">蛋白质半胱氨酸氧化还原构象开关与病原效应子催化的四大非常规共价修饰</text>
+<text x="1018" y="29" text-anchor="end" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="11.5" fill="#cfe4ed">Ch15 · Redox &amp; Effector PTMs</text>
+<rect x="20" y="58" width="445" height="432" rx="8" fill="#f5f9fb" stroke="#c6dae3" stroke-width="1.3"/>
+<text x="34" y="79" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">A. 半胱氨酸巯基氧化还原阶梯与 NPR1 寡聚—单体转换</text>
+<rect x="40" y="96" width="405" height="118" rx="8" fill="#eaf3f6" stroke="#1f6880" stroke-width="1.4"/>
+<text x="242.5" y="117.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">微环境降低 pKa 生成高核亲和性硫醇阴离子（Cys-S⁻）</text>
+<text x="242.5" y="134.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 轻度 H2O2 氧化：Cys-S⁻ → 次磺酸 Cys-SOH（可逆传感中间体，调控 RBOHD 与激酶）</text>
+<text x="242.5" y="149.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 谷胱甘肽化 / 二硫键：Cys-SOH + RSH → 分子间二硫键 Cys-S-S-Cys</text>
+<text x="242.5" y="164.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 一氧化氮 GSNO 修饰：形成 S-亚硝基化 Cys-SNO；过度氧化生 -SO2H/-SO3H 则不可逆失活</text>
+<rect x="40" y="234" width="405" height="234" rx="8" fill="#e9f5ee" stroke="#236b48" stroke-width="1.4"/>
+<text x="242.5" y="255.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">NPR1 的氧化还原双向平衡（Mou et al., 2003; Tada et al., 2008）</text>
+<text x="242.5" y="272.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 静息胞质储库：NPR1 借 Cys82 / Cys216 等分子间二硫键维持大分子量寡聚体滞留胞质</text>
+<text x="242.5" y="287.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 促寡聚维持臂：GSNO 催化 Cys156 S-亚硝基化，促进二硫键交联防止储库耗竭</text>
+<text x="242.5" y="302.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 促单体释放臂：SA 积累触发细胞还原电势回升并诱导硫氧还蛋白 TRX-h3 / TRX-h5，</text>
+<text x="242.5" y="317.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">  特异性还原分子间二硫键释放 NPR1 单体（或活性二聚单元）经核孔进入细胞核</text>
+<text x="242.5" y="332.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 实验要点：非还原 SDS-PAGE（不加 DTT/β-ME）提取时必须加入碘乙酰胺（IAM）封闭游离 -SH，</text>
+<text x="242.5" y="347.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">  否则破膜接触空气氧会人为产生裂解后二硫键交联伪影</text>
+<rect x="482" y="58" width="538" height="432" rx="8" fill="#ffffff" stroke="#c6dae3" stroke-width="1.3"/>
+<text x="496" y="79" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">B. 病原细菌效应子对宿主免疫节点的非常规生化共价手术</text>
+<rect x="502" y="94" width="498" height="84" rx="8" fill="#fdfcfc" stroke="#1f6880" stroke-width="1.4"/>
+<text x="751.0" y="115.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">1. 赖氨酸 / 丝苏氨酸乙酰化 (PopP2 / HopZ1a)</text>
+<text x="751.0" y="132.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">利用宿主辅因子 IP6 变构激活乙酰转移酶活，共价转移乙酰基修饰 WRKY DN</text>
+<text x="751.0" y="147.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">A 结合域关键 Lys（中和正电荷阻断结合 W-box；并触发 RRS1-R 整</text>
+<text x="751.0" y="162.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">合诱饵激活）</text>
+<rect x="502" y="190" width="498" height="84" rx="8" fill="#fdfcfc" stroke="#683894" stroke-width="1.4"/>
+<text x="751.0" y="211.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">2. 丝/苏氨酸单磷酸尿苷酸化 (AvrAC / XopAC)</text>
+<text x="751.0" y="228.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">以 UTP 为供体将 UMP 共价挂载于 BIK1 / RIPK 激活环保守 S</text>
+<text x="751.0" y="243.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">er/Thr 羟基上，用庞大核苷酸基团物理封死上游激酶磷酸化位点（植物演化出 P</text>
+<text x="751.0" y="258.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">BL2-RKS1-ZAR1 诱饵识别）</text>
+<rect x="502" y="286" width="498" height="84" rx="8" fill="#fdfcfc" stroke="#c25915" stroke-width="1.4"/>
+<text x="751.0" y="307.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">3. 精氨酸/天冬酰胺 ADP-核糖基化 (HopF2 / AvrRpm2)</text>
+<text x="751.0" y="324.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">劈开宿主 NAD+ 将庞大的 ADP-核糖基团共价转移至 MKK5、RIN4 或</text>
+<text x="751.0" y="339.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">组蛋白表面，阻断激酶对 MAPK 的识别或改变 RIN4 构象触发 RPM1 监</text>
+<text x="751.0" y="354.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">控</text>
+<rect x="502" y="382" width="498" height="84" rx="8" fill="#fdfcfc" stroke="#a82e2e" stroke-width="1.4"/>
+<text x="751.0" y="403.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">4. 磷酸苏氨酸裂解酶不可逆 β-消除 (HopAI1)</text>
+<text x="751.0" y="420.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">并非普通磷酸酶水解还原为 -OH，而是直接断裂 C-O 键脱去 H3PO4，将 </text>
+<text x="751.0" y="435.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">MPK3/MPK6 双磷酸化环 pThr 永久转化为含 C=C 双键的脱氢丁氨酸</text>
+<text x="751.0" y="450.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">，彻底废除重新磷酸化可能</text>
+<text x="520.0" y="518" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#5a6d75">生物化学机制图：鉴定未知效应子酶活常依赖高分辨串联质谱精确测定修饰肽段特征质量偏移（如乙酰化 +42.01 Da、UMP化 +306.03 Da、β-消除 -97.98 Da）。</text>
+</svg>

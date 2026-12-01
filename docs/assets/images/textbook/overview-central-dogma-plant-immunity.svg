@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 560" role="img" aria-label="植物免疫分子生物学的八维知识体系：中心法则多级门控与高阶解析工程">
+<defs>
+<marker id="arrT" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#163a4a"/></marker>
+<marker id="arrB" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#1f6880"/></marker>
+<marker id="arrG" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#236b48"/></marker>
+<marker id="arrO" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#c25915"/></marker>
+<marker id="arrP" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#683894"/></marker>
+<marker id="arrR" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#a82e2e"/></marker>
+<marker id="inhR" markerWidth="8" markerHeight="10" refX="4" refY="5" orient="auto"><line x1="4" y1="1" x2="4" y2="9" stroke="#a82e2e" stroke-width="2.4"/></marker>
+</defs>
+<rect x="0" y="0" width="1040" height="560" rx="12" fill="#ffffff" stroke="#cbd8df" stroke-width="1.5"/>
+<rect x="0" y="0" width="1040" height="46" rx="12" fill="#163a4a"/>
+<rect x="0" y="24" width="1040" height="22" fill="#163a4a"/>
+<text x="24" y="29" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">植物免疫分子生物学的八维知识体系：中心法则多级门控与高阶解析工程</text>
+<text x="1018" y="29" text-anchor="end" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="11.5" fill="#cfe4ed">Ch00–Ch23 + Toolkit</text>
+<rect x="18" y="60" width="1004" height="232" rx="8" fill="#f4f9fb" stroke="#bfd6e0" stroke-width="1.3"/>
+<text x="32" y="81" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">主线一：分子机制与生物物理底座（Ch00–Ch18 · 约 60%）</text>
+<rect x="34" y="96" width="152" height="82" rx="8" fill="#e7f3f7" stroke="#1f6880" stroke-width="1.4"/>
+<text x="110.0" y="117.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">第一篇 Ch00–02</text>
+<text x="110.0" y="134.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">化学键与结合自由能</text>
+<text x="110.0" y="149.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">DNA大沟与结构域</text>
+<text x="110.0" y="164.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">相分离凝聚体物理</text>
+<rect x="200" y="96" width="152" height="82" rx="8" fill="#e9f5ee" stroke="#236b48" stroke-width="1.4"/>
+<text x="276.0" y="117.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">第二篇 Ch03–05</text>
+<text x="276.0" y="134.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">多倍体与NLR簇重组</text>
+<text x="276.0" y="149.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">组蛋白密码与H2A.Z</text>
+<text x="276.0" y="164.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">CG/CHG/CHH与RdDM</text>
+<rect x="366" y="96" width="152" height="82" rx="8" fill="#fef4e6" stroke="#c25915" stroke-width="1.4"/>
+<text x="442.0" y="117.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">第三篇 Ch06–08</text>
+<text x="442.0" y="134.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">Pol II CTD与中介体</text>
+<text x="442.0" y="149.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">WRKY/TGA与EAR阻遏</text>
+<text x="442.0" y="164.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">TALE效应子RVD密码</text>
+<rect x="532" y="96" width="152" height="82" rx="8" fill="#f3edf9" stroke="#683894" stroke-width="1.4"/>
+<text x="608.0" y="117.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">第四篇 Ch09–11</text>
+<text x="608.0" y="134.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">可变剪接与NMD制动</text>
+<text x="608.0" y="149.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">DCL/AGO与phasiRNA</text>
+<text x="608.0" y="164.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">核糖体扫描与uORF</text>
+<rect x="698" y="96" width="152" height="82" rx="8" fill="#fbeeee" stroke="#a82e2e" stroke-width="1.4"/>
+<text x="774.0" y="117.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">第五篇 Ch12–15</text>
+<text x="774.0" y="134.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">ERQC糖基化与伴侣</text>
+<text x="774.0" y="149.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">RD/non-RD激酶开关</text>
+<text x="774.0" y="164.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">泛素分子胶与非常规PTM</text>
+<rect x="864" y="96" width="144" height="82" rx="8" fill="#eef2fb" stroke="#2b528c" stroke-width="1.4"/>
+<text x="936.0" y="117.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">第六篇 Ch16–18</text>
+<text x="936.0" y="134.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">SNARE外泌与内吞</text>
+<text x="936.0" y="149.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">电化学梯度与TIR信使</text>
+<text x="936.0" y="164.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">核孔Ran与叶绿体SA</text>
+<path d="M186 137 H198" fill="none" stroke="#163a4a" stroke-width="2.1" marker-end="url(#arrT)"/>
+<path d="M352 137 H364" fill="none" stroke="#163a4a" stroke-width="2.1" marker-end="url(#arrT)"/>
+<path d="M518 137 H530" fill="none" stroke="#163a4a" stroke-width="2.1" marker-end="url(#arrT)"/>
+<path d="M684 137 H696" fill="none" stroke="#163a4a" stroke-width="2.1" marker-end="url(#arrT)"/>
+<path d="M850 137 H862" fill="none" stroke="#163a4a" stroke-width="2.1" marker-end="url(#arrT)"/>
+<rect x="34" y="194" width="974" height="82" rx="8" fill="#ffffff" stroke="#d5e3ea" stroke-width="1.3"/>
+<text x="520" y="218" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">贯穿全书的植物免疫核心分子机器（由底层结构化学直通生理因果）</text>
+<rect x="45.0" y="235.0" width="126" height="26" rx="13.0" fill="#eaf3f6" stroke="#8cb3c2" stroke-width="1.2"/>
+<text x="108" y="252" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="700" fill="#163a4a">FLS2 / EFR / BAK1</text>
+<rect x="182.0" y="235.0" width="126" height="26" rx="13.0" fill="#eaf3f6" stroke="#8cb3c2" stroke-width="1.2"/>
+<text x="245" y="252" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="700" fill="#163a4a">BIK1 / MPK3/6</text>
+<rect x="319.0" y="235.0" width="126" height="26" rx="13.0" fill="#eaf3f6" stroke="#8cb3c2" stroke-width="1.2"/>
+<text x="382" y="252" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="700" fill="#163a4a">ZAR1 / Sr35 抗病小体</text>
+<rect x="456.0" y="235.0" width="126" height="26" rx="13.0" fill="#eaf3f6" stroke="#8cb3c2" stroke-width="1.2"/>
+<text x="519" y="252" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="700" fill="#163a4a">TIR–EDS1–RNL</text>
+<rect x="593.0" y="235.0" width="126" height="26" rx="13.0" fill="#eaf3f6" stroke="#8cb3c2" stroke-width="1.2"/>
+<text x="656" y="252" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="700" fill="#163a4a">NPR1 / COI1 分子胶</text>
+<rect x="730.0" y="235.0" width="126" height="26" rx="13.0" fill="#eaf3f6" stroke="#8cb3c2" stroke-width="1.2"/>
+<text x="793" y="252" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="700" fill="#163a4a">TBF1 uORF / NMD</text>
+<rect x="867.0" y="235.0" width="126" height="26" rx="13.0" fill="#eaf3f6" stroke="#8cb3c2" stroke-width="1.2"/>
+<text x="930" y="252" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" font-weight="700" fill="#163a4a">TALE / 效应子酶</text>
+<rect x="18" y="306" width="1004" height="216" rx="8" fill="#f9f7f2" stroke="#dcd3be" stroke-width="1.3"/>
+<text x="32" y="327" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">主线二：分子工程、结构解析与单细胞组学化学原理（Ch19–Ch23 + Toolkit · 约 40%）</text>
+<rect x="36" y="344" width="305" height="156" rx="8" fill="#fffaf0" stroke="#b87a19" stroke-width="1.4"/>
+<text x="188.5" y="365.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">第七篇：核酸操作、MoClo克隆与精准编辑</text>
+<text x="188.5" y="382.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• CTAB/硅胶膜分离化学与高保真聚合酶改造</text>
+<text x="188.5" y="397.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• Type IIS 酶与 Golden Gate/MoClo 四碱基语法</text>
+<text x="188.5" y="412.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 农杆菌 VirD2-T-strand 跨界入核整合机制</text>
+<text x="188.5" y="427.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• SpCas9、单碱基编辑 CBE/ABE 与引导编辑 PE</text>
+<rect x="360" y="344" width="330" height="156" rx="8" fill="#eef6f9" stroke="#1f6880" stroke-width="1.4"/>
+<text x="525.0" y="365.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">第八篇：蛋白生化、冷冻电镜、AI预测与组学</text>
+<text x="525.0" y="382.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 昆虫杆状病毒表达、SEC 分子筛与米氏酶学重构</text>
+<text x="525.0" y="397.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• ITC / SPR / BLI 测定 ΔH、ΔS、k_on、k_off 与 K_D</text>
+<text x="525.0" y="412.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• Cryo-EM (FSC=0.143) 与 AlphaFold3 PAE 矩阵判读</text>
+<text x="525.0" y="427.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• Tn5 (ATAC/CUT&amp;Tag)、Ribo-seq 与单核 UMI 化学</text>
+<rect x="708" y="344" width="296" height="156" rx="8" fill="#f3eff8" stroke="#683894" stroke-width="1.4"/>
+<text x="856.0" y="365.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">顶栏附册：植物分子工具箱 (Toolkit)</text>
+<text x="856.0" y="382.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 启动子/强终止子防沉默与诱导型表达选型表</text>
+<text x="856.0" y="397.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 荧光蛋白酸敏感性 pKa 表（质外体 pH 5.3 避坑）</text>
+<text x="856.0" y="412.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 激酶/NLR/TIR/RING 失活与自激活点突变字典</text>
+<text x="856.0" y="427.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 缓冲液、去垢剂 CMC 与药理抑制剂靶点速查</text>
+<path d="M520 292 V306" fill="none" stroke="#163a4a" stroke-width="2.4" marker-end="url(#arrT)"/>
+<text x="520.0" y="548" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#5a6d75">概念架构图：上半部分解析活细胞分子机器运转规律，下半部分解析观测、重构与精准改造这些机器的实验与计算原理。</text>
+</svg>

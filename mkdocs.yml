@@ -1,0 +1,115 @@
+site_name: 植物分子生物学
+site_description: 从大分子结构化学、中心法则多级门控到免疫机制解析与精准分子工程——面向植物免疫研究的现代分子生物学系统教材（v1.0）
+site_author: Peter
+site_url: https://petemeng.github.io/Plant-Molecular-Biology-Notes/
+repo_url: https://github.com/petemeng/Plant-Molecular-Biology-Notes
+repo_name: petemeng/Plant-Molecular-Biology-Notes
+
+theme:
+  name: material
+  language: zh
+  font: false
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: 切换至深色护眼模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: 切换至浅色纸本模式
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - search.highlight
+    - search.suggest
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - pymdownx.caret
+  - pymdownx.tilde
+  - pymdownx.details
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify {kwds: {case: lower}}
+
+extra_css:
+  - assets/stylesheets/textbook.css
+
+extra_javascript:
+  - assets/javascripts/toolkit-filter.js
+  - assets/javascripts/paper-figures.js
+
+extra:
+  book_revision: '2026 年 12 月 1 日（v1.0）'
+
+nav:
+  - 导学与总览:
+      - 前言与全书导览: index.md
+      - 学习路线、教材导读与双书联动: learning/学习路线与双书联动指南.md
+      - 细胞尺度、数量级与定量直觉: learning/分子尺度数量级与热力学直觉.md
+  - 结构、基因组与表观 (Ch00–05):
+      - 第一篇 大分子结构化学与生物物理底座:
+          - Ch00 化学键、热力学与互作定量基础: part1-生物大分子结构化学与生物物理底座/ch00-化学键热力学与生物分子互作定量基础.md
+          - Ch01 核酸分子构象、拓扑与序列识别化学: part1-生物大分子结构化学与生物物理底座/ch01-核酸分子构象拓扑与序列识别化学.md
+          - Ch02 蛋白质折叠、结构域与生物分子凝聚体: part1-生物大分子结构化学与生物物理底座/ch02-蛋白质折叠结构域模块化与生物分子凝聚体.md
+      - 第二篇 植物基因组架构与表观遗传调控:
+          - Ch03 基因组结构、DNA复制修复与基因簇演化: part2-植物基因组架构与表观遗传调控/ch03-植物基因组结构DNA复制修复与基因簇演化.md
+          - Ch04 核小体动态、组蛋白密码与染色质重塑: part2-植物基因组架构与表观遗传调控/ch04-核小体动态组蛋白密码与染色质重塑机器.md
+          - Ch05 植物DNA甲基化、RdDM与免疫表观记忆: part2-植物基因组架构与表观遗传调控/ch05-植物DNA甲基化体系RdDM通路与免疫表观记忆.md
+  - 转录、RNA与翻译 (Ch06–11):
+      - 第三篇 转录机器与顺式调控密码:
+          - Ch06 RNA聚合酶II转录循环与中介体复合物: part3-转录机器与顺式调控密码/ch06-真核RNA聚合酶II转录循环与中介体复合物.md
+          - Ch07 植物转录因子家族、顺式元件与组合调控: part3-转录机器与顺式调控密码/ch07-植物转录因子结构家族顺式元件与组合调控逻辑.md
+          - Ch08 病原效应子对宿主转录与染色质的劫持: part3-转录机器与顺式调控密码/ch08-病原效应子对宿主转录与染色质机器的分子劫持.md
+      - 第四篇 RNA加工、小RNA与翻译门控:
+          - Ch09 前体mRNA加工、可变剪接与RNA质量控制: part4-RNA加工小RNA与翻译门控/ch09-前体mRNA加工可变剪接表观转录组与RNA质量控制.md
+          - Ch10 植物小RNA生物发生、RISC与跨界RNAi: part4-RNA加工小RNA与翻译门控/ch10-植物小RNA生物发生RISC沉默机器与跨界RNA干扰.md
+          - Ch11 蛋白质翻译机制、uORF门控与核糖体动态: part4-RNA加工小RNA与翻译门控/ch11-真核蛋白质翻译机制uORF翻译门控与核糖体动态.md
+  - 蛋白修饰、膜与信使 (Ch12–18):
+      - 第五篇 蛋白质质控、修饰密码与稳态降解:
+          - Ch12 蛋白质分选、内质网糖基化质控与伴侣网络: part5-蛋白质质控修饰密码与稳态降解/ch12-蛋白质分选内质网糖基化质控与分子伴侣网络.md
+          - Ch13 可逆磷酸化、激酶结构开关与磷酸酶调控: part5-蛋白质质控修饰密码与稳态降解/ch13-蛋白质可逆磷酸化激酶结构开关与磷酸酶调控.md
+          - Ch14 泛素密码、蛋白酶体、分子胶受体与自噬: part5-蛋白质质控修饰密码与稳态降解/ch14-泛素密码蛋白酶体降解分子胶受体与选择性自噬.md
+          - Ch15 氧化还原修饰、脂酰化与非常规生化修饰: part5-蛋白质质控修饰密码与稳态降解/ch15-氧化还原修饰酰基化与病原效应子催化的非常规生化修饰.md
+      - 第六篇 生物膜动力学、第二信使与细胞器通讯:
+          - Ch16 膜纳米微区、囊泡运输与受体胞吞周转: part6-生物膜动力学第二信使与细胞器通讯/ch16-生物膜纳米微区囊泡运输与受体胞吞周转机制.md
+          - Ch17 跨膜电化学梯度、离子通道与核苷酸信使: part6-生物膜动力学第二信使与细胞器通讯/ch17-跨膜电化学梯度离子通道与免疫核苷酸第二信使.md
+          - Ch18 核质转运、叶绿体逆行信号与死亡执行器: part6-生物膜动力学第二信使与细胞器通讯/ch18-核质转运叶绿体逆行信号与细胞死亡分子执行器.md
+  - 克隆编辑与结构组学 (Ch19–23):
+      - 第七篇 核酸操作、模块化克隆与精准基因编辑:
+          - Ch19 核酸分离化学、聚合酶工程与MoClo克隆: part7-核酸操作模块化克隆与精准基因编辑/ch19-核酸分离物理化学PCR聚合酶工程与现代模块化分子克隆.md
+          - Ch20 RNA沉默工程与植物CRISPR精准编辑原理: part7-核酸操作模块化克隆与精准基因编辑/ch20-RNA沉默工程与植物CRISPR精准基因组编辑设计原理.md
+      - 第八篇 蛋白生化、结构解析、AI预测与前沿组学:
+          - Ch21 重组蛋白表达纯化、酶学重构与生物物理定量: part8-蛋白生化结构解析AI预测与前沿组学/ch21-重组蛋白异源表达层析纯化酶学重构与生物物理定量.md
+          - Ch22 晶体学、单颗粒冷冻电镜与AlphaFold结构设计: part8-蛋白生化结构解析AI预测与前沿组学/ch22-结构分子生物学单颗粒冷冻电镜与AI结构预测设计.md
+          - Ch23 染色质、转录、翻译与单细胞组学捕获化学: part8-蛋白生化结构解析AI预测与前沿组学/ch23-染色质转录组翻译组与单细胞空间分子捕获的底层化学原理.md
+  - 分子工具箱 (Toolkit):
+      - 分子元件与生化设计总览: toolkit/index.md
+      - 启动子、终止子与UTR调控元件手册: toolkit/启动子终止子与UTR调控元件手册.md
+      - 融合标签、荧光蛋白、连接肽与定位信号手册: toolkit/融合标签荧光蛋白连接肽与定位信号手册.md
+      - 免疫核心结构域与功能点突变设计速查: toolkit/免疫核心结构域与功能点突变设计速查.md
+      - 十项奠基与标杆分子实验逻辑拆解: toolkit/十项奠基与标杆分子实验逻辑拆解.md
+  - 附录与索引:
+      - 分子生物学与结构生化核心术语表: appendix/术语表.md
+      - 缓冲液、去垢剂CMC与生化抑制剂机理速查: appendix/常用缓冲液去垢剂与生化抑制剂机理速查.md
+      - 推荐阅读、经典教材与数据库实战指引: appendix/推荐阅读经典教材与数据库指引.md
+      - 版本说明与证据边界: appendix/版本说明与证据边界.md

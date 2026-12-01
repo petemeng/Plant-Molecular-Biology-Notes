@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 530" role="img" aria-label="Type IIS 酶驱动的 Golden Gate / MoClo 模块化组装语法与农杆菌 T-DNA 跨界极性整合">
+<defs>
+<marker id="arrT" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#163a4a"/></marker>
+<marker id="arrB" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#1f6880"/></marker>
+<marker id="arrG" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#236b48"/></marker>
+<marker id="arrO" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#c25915"/></marker>
+<marker id="arrP" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#683894"/></marker>
+<marker id="arrR" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#a82e2e"/></marker>
+<marker id="inhR" markerWidth="8" markerHeight="10" refX="4" refY="5" orient="auto"><line x1="4" y1="1" x2="4" y2="9" stroke="#a82e2e" stroke-width="2.4"/></marker>
+</defs>
+<rect x="0" y="0" width="1040" height="530" rx="12" fill="#ffffff" stroke="#cbd8df" stroke-width="1.5"/>
+<rect x="0" y="0" width="1040" height="46" rx="12" fill="#163a4a"/>
+<rect x="0" y="24" width="1040" height="22" fill="#163a4a"/>
+<text x="24" y="29" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">Type IIS 酶驱动的 Golden Gate / MoClo 模块化组装语法与农杆菌 T-DNA 跨界极性整合</text>
+<text x="1018" y="29" text-anchor="end" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="11.5" fill="#cfe4ed">Ch19 · MoClo &amp; T-DNA Delivery</text>
+<rect x="20" y="58" width="520" height="432" rx="8" fill="#f5f9fb" stroke="#c6dae3" stroke-width="1.3"/>
+<text x="34" y="79" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">A. Type IIS 内切酶（BsaI / BpiI）外侧切割与植物 MoClo 标准四碱基粘端语法</text>
+<rect x="40" y="94" width="480" height="108" rx="8" fill="#eaf3f6" stroke="#1f6880" stroke-width="1.4"/>
+<text x="280.0" y="115.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">为什么 Golden Gate 能单管等温循环无痕拼接 6–10 个元件？</text>
+<text x="280.0" y="132.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 经典 IIP 酶（EcoRI）在回文识别位点内部切割，连接后原酶切位点保留（不可同管边切边连且留疤痕）</text>
+<text x="280.0" y="147.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• Type IIS 酶（BsaI：GGTCTC(1/5)）在非对称识别序列外侧切割，产生可由设计者自由指定的 4-nt 突出粘端；</text>
+<text x="280.0" y="162.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">  正确拼接后两侧 BsaI 识别序列随载体骨架废片脱落，终产物对 BsaI 完全免疫，反应向终点不可逆推进</text>
+<text x="280" y="224" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="11" font-weight="700" fill="#163a4a">植物合成生物学通用 Phytobrick / MoClo Level 1 转录单元标准融合边界：</text>
+<rect x="40.0" y="244.0" width="44" height="24" rx="12.0" fill="#683894"/>
+<text x="62.0" y="260" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">GGAG</text>
+<rect x="89.0" y="241.0" width="62" height="30" rx="15.0" fill="#e9f5ee" stroke="#7898a6" stroke-width="1.2"/>
+<text x="120.0" y="260" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="9.5" font-weight="700" fill="#163a4a">Promoter</text>
+<rect x="156.0" y="244.0" width="44" height="24" rx="12.0" fill="#a82e2e"/>
+<text x="178.0" y="260" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">AATG</text>
+<rect x="205.0" y="241.0" width="62" height="30" rx="15.0" fill="#eaf3f6" stroke="#7898a6" stroke-width="1.2"/>
+<text x="236.0" y="260" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="9.5" font-weight="700" fill="#163a4a">CDS (ATG...)</text>
+<rect x="272.0" y="244.0" width="44" height="24" rx="12.0" fill="#c25915"/>
+<text x="294.0" y="260" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">GCTT</text>
+<rect x="321.0" y="241.0" width="62" height="30" rx="15.0" fill="#fff8ee" stroke="#7898a6" stroke-width="1.2"/>
+<text x="352.0" y="260" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="9.5" font-weight="700" fill="#163a4a">C-Tag</text>
+<rect x="388.0" y="244.0" width="44" height="24" rx="12.0" fill="#1f6880"/>
+<text x="410.0" y="260" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">CGCT</text>
+<rect x="437.0" y="241.0" width="62" height="30" rx="15.0" fill="#f3edf9" stroke="#7898a6" stroke-width="1.2"/>
+<text x="468.0" y="260" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="9.5" font-weight="700" fill="#163a4a">Terminator</text>
+<rect x="504.0" y="244.0" width="44" height="24" rx="12.0" fill="#236b48"/>
+<text x="526.0" y="260" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">CGAA</text>
+<rect x="40" y="294" width="480" height="176" rx="8" fill="#fff8ee" stroke="#c25915" stroke-width="1.4"/>
+<text x="280.0" y="315.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">MoClo 三级层级迭代与元件“驯化（Domestication）”黄金操作准则</text>
+<text x="280.0" y="332.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• Level 0（元件库）：克隆前须检查目的基因内部是否含天然 BsaI / BpiI 识别位点，通过同义点突变消除（驯化）</text>
+<text x="280.0" y="347.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• Level 1（单转录单元）：用 BsaI + T4 连接酶组装完整基因表达盒（蓝白斑或 ccdB 致死反筛空载）</text>
+<text x="280.0" y="362.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• Level 2（多基因双元载体）：切换正交酶 BpiI 将『抗病基因1 + 抗病基因2 + 报告基因 + 植物筛选盒』一次性堆叠</text>
+<text x="280.0" y="377.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 高保真粘端配对：严禁在同一反应中使用回文粘端（如 ATAT 会自连）或仅差 1 碱基的易错配粘端组合</text>
+<rect x="556" y="58" width="464" height="432" rx="8" fill="#ffffff" stroke="#c6dae3" stroke-width="1.3"/>
+<text x="570" y="79" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#163a4a">B. 根癌农杆菌单链 T-strand 极性递送与载体左右边界设计铁律</text>
+<rect x="576" y="94" width="424" height="118" rx="8" fill="#e9f5ee" stroke="#236b48" stroke-width="1.4"/>
+<text x="788.0" y="115.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">1. 伤源酚类诱导与右边界（RB）起始极性切割</text>
+<text x="788.0" y="132.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 植物伤口释放乙酰丁香酮（AS）在偏酸 pH 下激活农杆菌膜传感器 VirA → 磷酸化 VirG</text>
+<text x="788.0" y="147.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 核酸内切酶 VirD1/VirD2 在双元载体 25-bp 右边界（RB）下链切口，VirD2 共价键结合于 5&#x27; 端，</text>
+<text x="788.0" y="162.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">  沿 RB → LB 方向置换剥离单链 T-strand 并引领其经 IV 型分泌通道注入植物细胞</text>
+<rect x="576" y="228" width="424" height="118" rx="8" fill="#eaf3f6" stroke="#1f6880" stroke-width="1.4"/>
+<text x="788.0" y="249.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">2. 胞质护航入核与植物基因组微同源整合</text>
+<text x="788.0" y="266.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 大量单链结合蛋白 VirE2 沿途包裹 T-strand 形成电话线状核蛋白复合体，抵御植物外切核酸酶降解</text>
+<text x="788.0" y="281.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• VirD2 自身携带真核双分型 NLS 招募植物 Importin-α 牵引 5&#x27;(RB) 端率先进核</text>
+<text x="788.0" y="296.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">• 依赖植物内源 Pol θ (TMEJ) 在染色体自然双链切口处完成随机位点整合（常伴随多拷贝串联）</text>
+<rect x="576" y="362" width="424" height="108" rx="8" fill="#fbeeee" stroke="#a82e2e" stroke-width="1.4"/>
+<text x="788.0" y="383.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" font-weight="700" fill="#123240">3. 为什么植物抗生素/除草剂抗性筛选盒必须紧靠左边界（LB）？</text>
+<text x="788.0" y="400.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">由于 5&#x27; 端（RB 侧）受共价结合的 VirD2 严密护盾，而裸露的 3&#x27; 端（LB 侧）在传递与整合中极易遭植物</text>
+<text x="788.0" y="415.0" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#35505c">3&#x27;→5&#x27; 外切核酸酶啃噬截短：将筛选标记置于 LB 侧，凡能在筛选板上存活的植株，其上游 RB 侧目的基因必完整。</text>
+<text x="520.0" y="518" text-anchor="middle" font-family="system-ui,-apple-system,'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="10.5" fill="#5a6d75">分子克隆工程图：理解 RB→LB 的 5&#x27;→3&#x27; 单链递送极性，是正确排布大片段多基因抗病双元载体元件顺序的物理依据。</text>
+</svg>
