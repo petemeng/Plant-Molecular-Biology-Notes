@@ -1,5 +1,5 @@
 site_name: 植物分子生物学
-site_description: 从大分子结构化学、中心法则多级门控到免疫机制解析与精准分子工程——面向植物免疫研究的现代分子生物学系统教材（v1.1）
+site_description: 从大分子结构化学、中心法则多级门控到免疫机制解析与精准分子工程——面向植物免疫研究的现代分子生物学系统教材（v1.2）
 site_author: Peter
 site_url: https://petemeng.github.io/Plant-Molecular-Biology-Notes/
 repo_url: https://github.com/petemeng/Plant-Molecular-Biology-Notes
@@ -59,11 +59,12 @@ extra_javascript:
   - assets/javascripts/paper-figures.js
 
 extra:
-  book_revision: '2026 年 12 月 1 日（v1.1 原图增强版）'
+  book_revision: '2026 年 12 月 11 日（v1.2 横向辨析与原图增强版）'
 
 nav:
   - 导学与总览:
       - 前言与全书导览: index.md
+      - 核心机器与易混概念横向辨析: learning/核心分子机器与易混概念横向辨析图谱.md
       - 学习路线、教材导读与双书联动: learning/学习路线与双书联动指南.md
       - 细胞尺度、数量级与定量直觉: learning/分子尺度数量级与热力学直觉.md
   - 结构、基因组与表观 (Ch00–05):
